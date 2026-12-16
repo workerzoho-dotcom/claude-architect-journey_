@@ -37,3 +37,4 @@
 
 Day 2 :cloned a repo to my laptop
 Goal: become a Claude AI architect
+Trying my best.
