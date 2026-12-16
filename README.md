@@ -1,4 +1,4 @@
-<div align="center">
+# My Claude Journey (branch version)
 
 # 🎉 Congratulations workerzoho-dotcom! 🎉
 
