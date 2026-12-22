@@ -6,3 +6,4 @@ Password_policy = len(Password) >= 12
 print("Hello", Username)
 print(len(Password) >=12)
 print(f"Username: {Username} | Password length: {len(Password)} | Policy met: {Password_policy} | Password Match: {Passwords_match}")
+print(Username.replace(" ", "."))
